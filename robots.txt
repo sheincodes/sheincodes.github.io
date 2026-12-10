@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hobae063-lang.github.io/shein-codes/sitemap.xml
+Sitemap: https://sheincodes.github.io/sitemap.xml
