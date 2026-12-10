@@ -1,21 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://sheincodes.github.io/</loc>
+  <url><loc>https://sheincodes.github.io/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://sheincodes.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://sheincodes.github.io/"/>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://sheincodes.github.io/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en.html"/></url>
+  <url><loc>https://sheincodes.github.io/products.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sheincodes.github.io/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en-products.html"/></url>
+  <url><loc>https://sheincodes.github.io/en.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://sheincodes.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://sheincodes.github.io/"/>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en.html"/></url>
+  <url><loc>https://sheincodes.github.io/en-products.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sheincodes.github.io/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sheincodes.github.io/en-products.html"/></url>
 </urlset>
