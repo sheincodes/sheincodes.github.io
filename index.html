@@ -210,9 +210,9 @@ footer{border-top:1px solid var(--line)}
     var codeEl=card.querySelector('.camp-code .val');
     var code=codeEl?codeEl.textContent.trim():'';
     var open=card.querySelector('a.btn-open');
-    if(open){open.addEventListener('click',function(){if(window.gtag){gtag('event','open_offer',{campaign_code:code});}});}
+    if(open){open.addEventListener('click',function(){if(window.gtag){gtag('event','open_offer_'+code,{campaign_code:code});}});}
     var cp=card.querySelector('[data-copy]');
-    if(cp){cp.addEventListener('click',function(){if(window.gtag){gtag('event','copy_code',{campaign_code:code});}});}
+    if(cp){cp.addEventListener('click',function(){if(window.gtag){gtag('event','copy_code_'+code,{campaign_code:code});}});}
   });
   var hn=document.getElementById('hits-n'), hw=document.getElementById('hits');
   if(hn&&hw){
@@ -233,4 +233,4 @@ footer{border-top:1px solid var(--line)}
 
 </script>
 </body>
-</html>
+        </html>
