@@ -23,6 +23,8 @@
 <meta name="twitter:title" content="Shein Discount Code and Campaign Coupons — Copy the Code, Open the Offer">
 <meta name="twitter:description" content="Every Shein campaign code on one page with its image and its link. Copy a Shein discount code or Shein coupon code for new users, beauty, clothing, jewellery and SHEGLAM, and see how to use it in the Shein app.">
 <meta name="twitter:image" content="https://img.ltwebstatic.com/v4/j/koc/2025/05/30/d2/1748589909a825e99a6dd2ab4a7e700a555d891b0a.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S101FKWPRS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S101FKWPRS');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
@@ -87,6 +89,8 @@ footer{border-top:1px solid var(--line)}
 .btn-open{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:2px solid var(--pink);border-radius:999px;color:var(--pink-dark);background:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:0 14px;text-align:center}
 @media(max-width:360px){.camp-actions{grid-template-columns:1fr}}
 .camp.featured{border:2px solid var(--pink);box-shadow:0 6px 22px rgba(239,61,118,.18);background:linear-gradient(180deg,#fff 0%,#fff5f9 100%)}
+.hits{font-size:13px;color:var(--ink2);margin:6px 0 0}
+.hits b{color:var(--pink-dark);font-size:14px}
 .feat-badge{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:12px;letter-spacing:.03em;padding:5px 14px;border-radius:999px;margin:0 0 10px}
 
 </style>
@@ -194,13 +198,28 @@ footer{border-top:1px solid var(--line)}
     <a class="card" href="https://ehabahmedbooks.gumroad.com/l/affiliate-starter-bundle"><span><b>The Affiliate Starter Bundle</b><span>Two guides in one bundle on Gumroad</span></span><span class="arrow">›</span></a>
   </div>
 
-  <footer><p>Shein codes · <a class="lang" href="index.html">العربية</a></p><p>Last checked 10 December 2026. This page is not a shop; everything is bought inside Shein.</p></footer>
+  <footer><p>Shein codes · <a class="lang" href="index.html">العربية</a></p><p class="hits" id="hits" hidden>Visits <b id="hits-n">0</b></p><p>Last checked 10 December 2026. This page is not a shop; everything is bought inside Shein.</p></footer>
 </div>
 <script>
 (function(){
   function copy(text, ok, fail){
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(ok,fail);return;}
     try{var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.top='-1000px';document.body.appendChild(t);t.select();t.setSelectionRange(0,text.length);var r=document.execCommand('copy');document.body.removeChild(t);r?ok():fail();}catch(e){fail();}
+  }
+  document.querySelectorAll('.camp').forEach(function(card){
+    var codeEl=card.querySelector('.camp-code .val');
+    var code=codeEl?codeEl.textContent.trim():'';
+    var open=card.querySelector('a.btn-open');
+    if(open){open.addEventListener('click',function(){if(window.gtag){gtag('event','open_offer',{campaign_code:code});}});}
+    var cp=card.querySelector('[data-copy]');
+    if(cp){cp.addEventListener('click',function(){if(window.gtag){gtag('event','copy_code',{campaign_code:code});}});}
+  });
+  var hn=document.getElementById('hits-n'), hw=document.getElementById('hits');
+  if(hn&&hw){
+    fetch('https://abacus.jasoncameron.dev/hit/sheincodes-io/visits',{cache:'no-store'})
+      .then(function(r){return r.json();})
+      .then(function(d){if(d&&typeof d.value==='number'){hn.textContent=d.value.toLocaleString('en-US');hw.hidden=false;}})
+      .catch(function(){});
   }
   document.querySelectorAll('[data-copy]').forEach(function(btn){
     var label=btn.getAttribute('data-copy'), done=btn.getAttribute('data-done'), value=btn.getAttribute('data-value')||'';
@@ -214,4 +233,4 @@ footer{border-top:1px solid var(--line)}
 
 </script>
 </body>
-  </html>
+</html>
